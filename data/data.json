@@ -24,24 +24,10 @@
         "totalRepositoriesWithContributedIssues": 0,
         "totalRepositoriesWithContributedPullRequests": 4,
         "totalRepositoriesWithContributedPullRequestReviews": 2,
-        "restrictedContributionsCount": 510,
+        "restrictedContributionsCount": 493,
         "contributionCalendar": {
-          "totalContributions": 621,
+          "totalContributions": 604,
           "weeks": [
-            {
-              "contributionDays": [
-                {
-                  "date": "2025-11-28",
-                  "contributionCount": 21,
-                  "contributionLevel": "FOURTH_QUARTILE"
-                },
-                {
-                  "date": "2025-11-29",
-                  "contributionCount": 14,
-                  "contributionLevel": "FOURTH_QUARTILE"
-                }
-              ]
-            },
             {
               "contributionDays": [
                 {
@@ -2065,8 +2051,17 @@
                 },
                 {
                   "date": "2026-11-28",
-                  "contributionCount": 0,
-                  "contributionLevel": "NONE"
+                  "contributionCount": 3,
+                  "contributionLevel": "FIRST_QUARTILE"
+                }
+              ]
+            },
+            {
+              "contributionDays": [
+                {
+                  "date": "2026-11-29",
+                  "contributionCount": 1,
+                  "contributionLevel": "FIRST_QUARTILE"
                 }
               ]
             }
@@ -2074,7 +2069,7 @@
           "months": [
             {
               "name": "Nov",
-              "totalWeeks": 2,
+              "totalWeeks": 1,
               "firstDay": "2025-11-01"
             },
             {
@@ -2134,7 +2129,7 @@
             },
             {
               "name": "Nov",
-              "totalWeeks": 4,
+              "totalWeeks": 5,
               "firstDay": "2026-11-01"
             }
           ]
@@ -2143,9 +2138,9 @@
     },
     "rateLimit": {
       "cost": 1,
-      "remaining": 4997,
+      "remaining": 4999,
       "limit": 5000,
-      "resetAt": "2026-11-28T08:11:44Z"
+      "resetAt": "2026-11-29T07:45:04Z"
     }
   },
   "repositories": [
@@ -6593,7 +6588,7 @@
       "cost": 1,
       "remaining": 4999,
       "limit": 5000,
-      "resetAt": "2026-11-28T08:11:44Z"
+      "resetAt": "2026-11-29T07:45:04Z"
     }
   }
 }
