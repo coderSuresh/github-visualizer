@@ -24,9 +24,9 @@
         "totalRepositoriesWithContributedIssues": 0,
         "totalRepositoriesWithContributedPullRequests": 4,
         "totalRepositoriesWithContributedPullRequestReviews": 2,
-        "restrictedContributionsCount": 493,
+        "restrictedContributionsCount": 479,
         "contributionCalendar": {
-          "totalContributions": 604,
+          "totalContributions": 590,
           "weeks": [
             {
               "contributionDays": [
@@ -2062,6 +2062,11 @@
                   "date": "2026-11-29",
                   "contributionCount": 1,
                   "contributionLevel": "FIRST_QUARTILE"
+                },
+                {
+                  "date": "2026-11-30",
+                  "contributionCount": 0,
+                  "contributionLevel": "NONE"
                 }
               ]
             }
@@ -2138,9 +2143,9 @@
     },
     "rateLimit": {
       "cost": 1,
-      "remaining": 4999,
+      "remaining": 4998,
       "limit": 5000,
-      "resetAt": "2026-11-29T07:45:04Z"
+      "resetAt": "2026-11-30T08:26:53Z"
     }
   },
   "repositories": [
@@ -6588,7 +6593,7 @@
       "cost": 1,
       "remaining": 4999,
       "limit": 5000,
-      "resetAt": "2026-11-29T07:45:04Z"
+      "resetAt": "2026-11-30T08:26:53Z"
     }
   }
 }
