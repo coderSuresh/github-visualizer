@@ -4,16 +4,16 @@
     </style>
     <rect width="100%" height="100%" fill="#ffffff" rx="8" stroke="#e1e4e8" stroke-width="1"/>
     <text x="20" y="30" class="title">Top Languages</text>
-    <rect x="20" y="50" width="92.76978872856398" height="12" fill="#f1e05a" rx="3"/>
-<rect x="114.76978872856398" y="50" width="92.68321263639919" height="12" fill="#4F5D95" rx="3"/>
-<rect x="209.45300136496317" y="50" width="70.69302832751865" height="12" fill="#3178c6" rx="3"/>
-<rect x="282.1460296924818" y="50" width="65.70266789435651" height="12" fill="#663399" rx="3"/>
-<rect x="349.84869758683834" y="50" width="56.89551815504635" height="12" fill="#e34c26" rx="3"/>
-<rect x="408.74421574188466" y="50" width="18.262260710557875" height="12" fill="#f34b7d" rx="3"/>
-<rect x="429.00647645244254" y="50" width="12.026921761968033" height="12" fill="#555555" rx="3"/>
-<rect x="443.03339821441057" y="50" width="11.674607152199869" height="12" fill="#7355dd" rx="3"/>
-<rect x="456.70800536661045" y="50" width="10.870236550450542" height="12" fill="#00B4AB" rx="3"/>
-<rect x="469.578241917061" y="50" width="10.421758082938997" height="12" fill="#945db7" rx="3"/>
+    <rect x="20" y="50" width="93.01398322869527" height="12" fill="#f1e05a" rx="3"/>
+<rect x="115.01398322869527" y="50" width="92.92717924546982" height="12" fill="#4F5D95" rx="3"/>
+<rect x="209.94116247416508" y="50" width="70.87911098386395" height="12" fill="#3178c6" rx="3"/>
+<rect x="282.820273458029" y="50" width="65.8756146086225" height="12" fill="#663399" rx="3"/>
+<rect x="350.6958880666515" y="50" width="58.41649811287925" height="12" fill="#e34c26" rx="3"/>
+<rect x="411.11238617953074" y="50" width="18.310331787215492" height="12" fill="#f34b7d" rx="3"/>
+<rect x="431.42271796674623" y="50" width="12.058579785426241" height="12" fill="#555555" rx="3"/>
+<rect x="445.48129775217245" y="50" width="10.898849874002595" height="12" fill="#00B4AB" rx="3"/>
+<rect x="458.3801476261751" y="50" width="10.449190893128947" height="12" fill="#945db7" rx="3"/>
+<rect x="470.82933851930403" y="50" width="9.170661480695927" height="12" fill="#7355dd" rx="3"/>
     
             <circle cx="25" cy="85" r="5" fill="#f1e05a"/>
             <text x="38" y="89" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">JavaScript 21.0%</text>
@@ -28,7 +28,7 @@
             <text x="38" y="114" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">CSS 14.9%</text>
 
             <circle cx="143" cy="110" r="5" fill="#e34c26"/>
-            <text x="156" y="114" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">HTML 12.9%</text>
+            <text x="156" y="114" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">HTML 13.2%</text>
 
             <circle cx="268" cy="110" r="5" fill="#f34b7d"/>
             <text x="281" y="114" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">C++ 4.1%</text>
@@ -36,13 +36,13 @@
             <circle cx="379" cy="110" r="5" fill="#555555"/>
             <text x="392" y="114" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">C 2.7%</text>
 
-            <circle cx="25" cy="135" r="5" fill="#7355dd"/>
-            <text x="38" y="139" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">C# 2.6%</text>
+            <circle cx="25" cy="135" r="5" fill="#00B4AB"/>
+            <text x="38" y="139" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">Dart 2.5%</text>
 
-            <circle cx="129" cy="135" r="5" fill="#00B4AB"/>
-            <text x="142" y="139" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">Dart 2.5%</text>
+            <circle cx="143" cy="135" r="5" fill="#945db7"/>
+            <text x="156" y="139" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">Visual Basic .NET 2.4%</text>
 
-            <circle cx="247" cy="135" r="5" fill="#945db7"/>
-            <text x="260" y="139" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">Visual Basic .NET 2.4%</text>
+            <circle cx="352" cy="135" r="5" fill="#7355dd"/>
+            <text x="365" y="139" font-family="Segoe UI, sans-serif" font-size="12" fill="#586069">C# 2.1%</text>
 
 </svg>
